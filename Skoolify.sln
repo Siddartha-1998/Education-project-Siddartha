@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "skoolify.client", "skoolify.client\skoolify.client.esproj", "{852A84C3-D149-B6F7-727D-4B62EF89D5F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Skoolify.Server", "Skoolify.Server\Skoolify.Server.csproj", "{0E7E520B-88BF-46B6-837B-C4C5C6846736}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{852A84C3-D149-B6F7-727D-4B62EF89D5F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{852A84C3-D149-B6F7-727D-4B62EF89D5F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{852A84C3-D149-B6F7-727D-4B62EF89D5F3}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{852A84C3-D149-B6F7-727D-4B62EF89D5F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{852A84C3-D149-B6F7-727D-4B62EF89D5F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{852A84C3-D149-B6F7-727D-4B62EF89D5F3}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{0E7E520B-88BF-46B6-837B-C4C5C6846736}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E7E520B-88BF-46B6-837B-C4C5C6846736}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E7E520B-88BF-46B6-837B-C4C5C6846736}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E7E520B-88BF-46B6-837B-C4C5C6846736}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77396C4B-A8FB-4034-A8AD-8083F017F036}
+	EndGlobalSection
+EndGlobal
